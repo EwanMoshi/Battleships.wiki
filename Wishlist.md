@@ -9,3 +9,7 @@
 * Different ships give you different abilities?
 * Can customise what fleet you play with?
 
+## Cool Stuff
+* Multiplayer.
+* A.I.
+* Campaign?
